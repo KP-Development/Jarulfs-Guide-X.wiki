@@ -1,1 +1,0 @@
-Welcome to the Jarulf's Guide X! This wiki contains an updated version of Jarulf's Guide repurposed for DevilutionX, intended to be easy to navigate, while maintaining the same level of detail as Jarulf's Guide.
